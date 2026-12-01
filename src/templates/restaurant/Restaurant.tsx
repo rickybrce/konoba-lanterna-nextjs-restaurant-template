@@ -15,6 +15,7 @@ import CookiesCont from "@/template-kit/CooliesContainer";
 import PriceTabs from "@/template-kit/PriceTabs";
 import InquiryForm from "@/template-kit/InquiryForm";
 import { restaurantPalettes } from "@/template-kit/palettes";
+import TemplateCredit from "@/template-kit/TemplateCredit";
 
 // Font is self-hosted via @fontsource (see globals.css .font-display-cormorant)
 const display = { variable: "font-display-cormorant" };
@@ -452,7 +453,7 @@ function Footer({ c }: { c: RestaurantContent }) {
       </div>
       <div className="border-t border-white/10">
         <p className="mx-auto max-w-[1920px] px-6 py-8 text-center text-xs lg:px-8">
-          &copy; {year} {c.general.copyright}
+          &copy; {year} {c.general.copyright}<TemplateCredit />
         </p>
       </div>
     </footer>
