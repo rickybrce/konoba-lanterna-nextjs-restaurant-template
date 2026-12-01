@@ -1,0 +1,32 @@
+{
+  "name": "rickys-restaurant-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Restaurant website template (Konoba Lanterna) by Ricky's Web Templates",
+  "homepage": "https://www.rickyswebtemplates.com/free-web-templates/restaurant",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "next build && npx --yes serve out"
+  },
+  "dependencies": {
+    "@fontsource-variable/cormorant-garamond": "^5.2.5",
+    "@fontsource-variable/plus-jakarta-sans": "^5.2.5",
+    "@headlessui/react": "^2.2.0",
+    "@heroicons/react": "^2.2.0",
+    "framer-motion": "^12.0.0",
+    "next": "^15.5.0",
+    "react": "^19.0.0",
+    "react-cookie": "^7.2.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5"
+  }
+}

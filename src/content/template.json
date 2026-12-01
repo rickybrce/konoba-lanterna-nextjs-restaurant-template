@@ -1,0 +1,398 @@
+{
+  "meta": {
+    "title": "Konoba Lanterna — Dalmatian cuisine, Split",
+    "description": "A traditional Dalmatian tavern in the heart of Split. Fresh fish, peka, local wines and a terrace with a view. Book a table online."
+  },
+  "general": {
+    "companyName": "Lanterna",
+    "companyTagline": "Tavern · Split",
+    "open": "Open menu",
+    "close": "Close menu",
+    "backToTop": "Back to top",
+    "colorPicker": "Choose color",
+    "copyright": "Konoba Lanterna. All rights reserved."
+  },
+  "nav": [
+    {
+      "title": "About",
+      "id": "about"
+    },
+    {
+      "title": "Menu",
+      "id": "menu"
+    },
+    {
+      "title": "Events",
+      "id": "events"
+    },
+    {
+      "title": "Gallery",
+      "id": "gallery"
+    },
+    {
+      "title": "Contact",
+      "id": "reservation"
+    }
+  ],
+  "cta": {
+    "title": "Book a table",
+    "url": "#reservation"
+  },
+  "hero": {
+    "eyebrow": "Dalmatian tavern · since 1987",
+    "titleStart": "A taste of",
+    "titleHighlight": "Dalmatia",
+    "description": "Fresh fish from the morning market, peka from the wood-fired oven and wines from family vineyards — in a stone tavern in the heart of the old town.",
+    "primaryCta": {
+      "title": "Book a table",
+      "url": "#reservation"
+    },
+    "secondaryCta": {
+      "title": "See the menu",
+      "url": "#menu"
+    },
+    "image": "/images/restaurant/hero.jpg",
+    "imageLabel": "Hero · 1920×1080",
+    "info": [
+      {
+        "icon": "clock",
+        "label": "Every day",
+        "value": "12:00 – 23:00"
+      },
+      {
+        "icon": "map",
+        "label": "Address",
+        "value": "Dioklecijanova 7, Split"
+      },
+      {
+        "icon": "phone",
+        "label": "Reservations",
+        "value": "+385 21 123 456"
+      }
+    ]
+  },
+  "about": {
+    "id": "about",
+    "eyebrow": "Our story",
+    "title": "Three generations, one kitchen",
+    "paragraphs": [
+      "Grandfather Ante opened Konoba Lanterna in 1987 in an old stone house behind the Peristyle. The recipes stayed the same — only the tables spread onto the terrace.",
+      "Every morning we pick fish at the market, vegetables come from our family garden in Kaštela, and the olive oil and wine from our own groves and vineyards."
+    ],
+    "signature": "Ante Jurić",
+    "signatureRole": "chef & owner",
+    "image1": "/images/restaurant/about-konoba.jpg",
+    "image1Label": "Tavern · 800×1000",
+    "image2": "/images/restaurant/about-chef.jpg",
+    "image2Label": "Chef · 600×750",
+    "stats": [
+      {
+        "value": "1987",
+        "label": "year we opened"
+      },
+      {
+        "value": "120",
+        "label": "seats on the terrace"
+      },
+      {
+        "value": "60+",
+        "label": "local wines"
+      }
+    ]
+  },
+  "dishes": {
+    "eyebrow": "Chef's choice",
+    "title": "The dishes we're known for",
+    "items": [
+      {
+        "name": "Octopus under the bell",
+        "description": "With potatoes, rosemary and olive oil, slow-baked for three hours.",
+        "price": "€28",
+        "image": "/images/restaurant/dish-peka.jpg",
+        "imageLabel": "Dish · 800×1000"
+      },
+      {
+        "name": "Black risotto",
+        "description": "Fresh cuttlefish, homemade stock and a splash of white wine.",
+        "price": "€18",
+        "image": "/images/restaurant/dish-fish.jpg",
+        "imageLabel": "Dish · 800×1000"
+      },
+      {
+        "name": "Pašticada with gnocchi",
+        "description": "A traditional Dalmatian recipe, marinated for two days.",
+        "price": "€22",
+        "image": "/images/restaurant/dish-black-risotto.jpg",
+        "imageLabel": "Dish · 800×1000"
+      }
+    ]
+  },
+  "menu": {
+    "id": "menu",
+    "eyebrow": "Menu",
+    "title": "From our kitchen",
+    "label": "Menu categories",
+    "note": "Prices in euros, VAT included. Ask your waiter about the fish of the day and allergens.",
+    "categories": [
+      {
+        "title": "Starters",
+        "items": [
+          {
+            "name": "Dalmatian prosciutto & Pag cheese",
+            "description": "With olives and homemade bread",
+            "price": "€16"
+          },
+          {
+            "name": "Tuna carpaccio",
+            "description": "Capers, rocket, lemon",
+            "price": "€15"
+          },
+          {
+            "name": "Octopus salad",
+            "description": "Potato, onion, parsley, olive oil",
+            "meta": "Signature",
+            "price": "€14"
+          },
+          {
+            "name": "Fish soup",
+            "description": "Cooked the traditional way",
+            "price": "€8"
+          }
+        ]
+      },
+      {
+        "title": "Mains",
+        "items": [
+          {
+            "name": "Pašticada with gnocchi",
+            "description": "Beef in a prune and wine sauce",
+            "meta": "Signature",
+            "price": "€22"
+          },
+          {
+            "name": "Veal under the bell",
+            "description": "For 2, order a day ahead",
+            "price": "€60"
+          },
+          {
+            "name": "Lamb chops",
+            "description": "With chard and potatoes",
+            "price": "€26"
+          },
+          {
+            "name": "Vegetable risotto",
+            "description": "Seasonal vegetables from our garden",
+            "meta": "Vegan",
+            "price": "€14"
+          }
+        ]
+      },
+      {
+        "title": "Fish & seafood",
+        "items": [
+          {
+            "name": "Grilled fish of the day",
+            "description": "Fresh from the market, priced per kilo",
+            "price": "€65/kg"
+          },
+          {
+            "name": "Black risotto",
+            "description": "Fresh cuttlefish",
+            "price": "€18"
+          },
+          {
+            "name": "Scampi buzara",
+            "description": "White wine, garlic, tomato",
+            "price": "€26"
+          },
+          {
+            "name": "Brodetto with polenta",
+            "description": "Mixed fish in tomato sauce",
+            "price": "€24"
+          }
+        ]
+      },
+      {
+        "title": "Desserts",
+        "items": [
+          {
+            "name": "Rožata",
+            "description": "Dubrovnik-style crème caramel",
+            "price": "€7"
+          },
+          {
+            "name": "Carob cake",
+            "description": "With almonds and honey",
+            "price": "€7"
+          },
+          {
+            "name": "Seasonal fruit",
+            "description": "From the family orchard",
+            "meta": "Vegan",
+            "price": "€6"
+          }
+        ]
+      },
+      {
+        "title": "Wines",
+        "items": [
+          {
+            "name": "Pošip, Korčula",
+            "description": "White · glass / bottle",
+            "price": "€6 / 32"
+          },
+          {
+            "name": "Plavac mali, Pelješac",
+            "description": "Red · glass / bottle",
+            "price": "€7 / 38"
+          },
+          {
+            "name": "Babić, Primošten",
+            "description": "Red · bottle",
+            "price": "€34"
+          },
+          {
+            "name": "House wine",
+            "description": "White or red · 0.5 l",
+            "meta": "Local",
+            "price": "€12"
+          }
+        ]
+      }
+    ]
+  },
+  "events": {
+    "id": "events",
+    "eyebrow": "Celebrations & events",
+    "title": "Your special occasions, our table",
+    "description": "Birthdays, christenings, business dinners or small weddings — we prepare a tailored menu for groups of 10 to 80, in the tavern or on the terrace.",
+    "features": [
+      "Private room for 40 guests",
+      "Tailored menu and wine list",
+      "Live klapa singers on request"
+    ],
+    "cta": {
+      "title": "Send an enquiry",
+      "url": "#reservation"
+    },
+    "image": "/images/restaurant/events.jpg",
+    "imageLabel": "Events · 1200×900"
+  },
+  "gallery": {
+    "id": "gallery",
+    "eyebrow": "Gallery",
+    "title": "Tavern atmosphere",
+    "images": [
+      {
+        "image": "/images/restaurant/gallery-1.jpg",
+        "imageLabel": "Gallery · 1000×1000"
+      },
+      {
+        "image": "/images/restaurant/gallery-2.jpg",
+        "imageLabel": "Gallery · 800×600"
+      },
+      {
+        "image": "/images/restaurant/gallery-3.jpg",
+        "imageLabel": "Gallery · 800×600"
+      },
+      {
+        "image": "/images/restaurant/gallery-4.jpg",
+        "imageLabel": "Gallery · 1000×500"
+      },
+      {
+        "image": "/images/restaurant/gallery-5.jpg",
+        "imageLabel": "Gallery · 1000×500"
+      },
+      {
+        "image": "/images/restaurant/gallery-6.jpg",
+        "imageLabel": "Gallery · 1000×500"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Guest reviews",
+    "title": "What our guests say",
+    "items": [
+      {
+        "quote": "The best octopus peka we've ever had. The atmosphere in the stone tavern is magical.",
+        "name": "Ivana M.",
+        "detail": "Zagreb"
+      },
+      {
+        "quote": "Authentic Dalmatian food, generous portions and the house wine is excellent. A must in Split!",
+        "name": "James R.",
+        "detail": "London"
+      },
+      {
+        "quote": "We celebrated our anniversary on the terrace — everything was perfect, from starters to rožata.",
+        "name": "Marko & Ana",
+        "detail": "Split"
+      }
+    ]
+  },
+  "reservation": {
+    "id": "reservation",
+    "eyebrow": "Reservations",
+    "title": "Book a table",
+    "description": "For groups larger than 10 or for peka, please call us directly. We send the booking confirmation by email.",
+    "hoursTitle": "Opening hours",
+    "hours": [
+      {
+        "day": "Monday – Friday",
+        "time": "12:00 – 23:00"
+      },
+      {
+        "day": "Saturday – Sunday",
+        "time": "12:00 – 24:00"
+      },
+      {
+        "day": "Kitchen",
+        "time": "until 22:30"
+      }
+    ],
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "mapLabel": "Map · Google Maps",
+    "mapConsent": {"text": "The map is loaded from Google Maps, which sets its own cookies. We'll show it once you accept marketing cookies.", "button": "Accept and show map", "openLink": "Open in Google Maps"},
+    "form": {
+      "title": "Online booking",
+      "subject": "Table reservation",
+      "submit": "Send booking",
+      "name": "Full name",
+      "phone": "Phone",
+      "date": "Date",
+      "time": "Time",
+      "times": [
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "18:00",
+        "19:00",
+        "20:00",
+        "21:00",
+        "22:00"
+      ],
+      "guests": "Guests",
+      "note": "Note (allergies, occasion…)"
+    }
+  },
+  "footer": {
+    "description": "A traditional Dalmatian tavern in the heart of Split since 1987.",
+    "navTitle": "Menu",
+    "contactTitle": "Contact",
+    "address": "Dioklecijanova 7, 21000 Split",
+    "phone": "+385 21 123 456",
+    "email": "info@example.com",
+    "social": [
+      {
+        "name": "Instagram",
+        "href": "#"
+      },
+      {
+        "name": "Facebook",
+        "href": "#"
+      }
+    ]
+  }
+}

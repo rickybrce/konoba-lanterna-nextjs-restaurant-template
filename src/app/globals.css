@@ -1,0 +1,36 @@
+@import "../template-kit/fonts.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Default theme colours (RGB channels). ColorSwitcher sets the active palette. */
+:root {
+  --color-brand: 102 16 242;
+  --color-accent: 22 128 251;
+  --color-on-brand: 255 255 255;
+  --color-on-accent: 255 255 255;
+}
+
+body {
+  @apply bg-white text-gray-900 antialiased;
+}
+
+/* Custom checkbox in forms */
+input:checked + div svg {
+  @apply block;
+}
+input:checked + div {
+  @apply border-brand bg-brand text-white;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .bg-grid-white {
+    background-image: linear-gradient(to right, rgb(255 255 255 / 0.12) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.12) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+}

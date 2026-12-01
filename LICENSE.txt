@@ -1,0 +1,24 @@
+Ricky's Web Templates - License
+https://www.rickyswebtemplates.com/license
+
+You may:
+- use this template for free, for personal and commercial websites;
+- use it for websites you build for clients, and charge for your work;
+- change the code, design, texts, colours and images in any way you want;
+- use it for as many websites as you like.
+
+You may not:
+- resell, sublicense or redistribute the template itself, modified or not,
+  for example on template marketplaces, in theme bundles or on download sites;
+- claim that you designed the original template.
+
+A credit link is not required, but a link to https://www.rickyswebtemplates.com is appreciated.
+
+The demo texts and photos describe a fictional business. Replace them with your
+own content before publishing. Company names, addresses and phone numbers are made up.
+
+Open-source packages used by the template (Next.js, React, Tailwind CSS, Headless UI,
+Heroicons, Framer Motion, Fontsource fonts) keep their own licenses.
+
+THE TEMPLATE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. Ricky's Web Templates
+is not liable for any damage or loss of data resulting from its use.
